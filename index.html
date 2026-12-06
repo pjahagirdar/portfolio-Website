@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prisha Jahagirdar | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header and navigation -->
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#about">About Me</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <h1>Prisha Jahagirdar</h1>
+    <p>Technology | Data Analytics | Business</p>
+    <div class="header-actions">
+    <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    <button id="download-pdf" type="button">Download PDF</button>
+  </div>
+  </header>
+
+  <main>
+    <!-- About me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <img class="profile-picture" src="profile.jpg" alt="Prisha Jahagirdar" width="160" height="160">
+        <p>I am a Penn State student studying Enterprise Technology Integration. I am interested in technology consulting, data analytics, and business development. I enjoy using technology to solve problems and improve everyday processes.</p>
+      </div>
+    </section>
+
+    <!-- Work experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="job-list">
+        <li class="job">
+          <h3><button class="job-button" data-company="Main Line Health" type="button">IT Training Intern</button></h3>
+          <p class="company">Main Line Health</p>
+          <p>Analyzed Epic activation reports, developed training documentation, and evaluated course feedback to support training improvements.</p>
+        </li>
+        <li class="job">
+          <h3><button class="job-button" data-company="Code Ninjas" type="button">Coding Instructor</button></h3>
+          <p class="company">Code Ninjas | February – September 2024</p>
+          <p>Taught Python, JavaScript, and Scratch while helping students develop programming and problem-solving skills.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills grid using Flexbox -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-label"><span>HTML</span><span>90%</span></div>
+          <div class="track" role="progressbar" aria-label="HTML" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="fill" style="--level: 90%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>CSS</span><span>85%</span></div>
+          <div class="track" role="progressbar" aria-label="CSS" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="fill" style="--level: 85%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>JavaScript</span><span>80%</span></div>
+          <div class="track" role="progressbar" aria-label="JavaScript" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div class="fill" style="--level: 80%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>React</span><span>70%</span></div>
+          <div class="track" role="progressbar" aria-label="React" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"><div class="fill" style="--level: 70%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-label"><span>Git</span><span>75%</span></div>
+          <div class="track" role="progressbar" aria-label="Git" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="fill" style="--level: 75%"></div></div>
+        </div>
+      </div>
+      <p class="other-skills">Other skills: Python, SQL, Excel, Epic, ServiceNow</p>
+    </section>
+
+    <!-- Project cards -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-container">
+        <article class="project-card">
+          <h3>Machine Learning</h3>
+          <p>Completed Python-based machine learning projects through the Nittany AI bootcamp.</p>
+        </article>
+        <article class="project-card">
+          <h3>Bike Share Analytics</h3>
+          <p>Analyzed Indego bike share data as part of the Perpay Analytics Data Challenge.</p>
+        </article>
+        <article class="project-card">
+          <h3>Web Development</h3>
+          <p>Built interactive web applications using HTML, CSS, JavaScript, and React.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact form: replace the endpoint before publishing -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Your email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>© 2026 Prisha Jahagirdar</footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
